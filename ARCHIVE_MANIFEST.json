@@ -1,0 +1,376 @@
+{
+  "snapshot_date": "2026-11-27",
+  "model_weights_included": true,
+  "files": [
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 2676,
+      "sha256": "1e930ffd56b9630fa5ed15ad276cb081818b3d9bda970a85c5a9ad43321b899c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11487,
+      "sha256": "2e8bd5fa77bdf8620a2280304bdc5e136eeb61868022fc5568b2fcbb4aa511fd"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 3197,
+      "sha256": "3a467f4c793824ecf7248a1adf1b677160ce917abc42bdf07d1ef37d9bed7206"
+    },
+    {
+      "path": "app.py",
+      "bytes": 23125,
+      "sha256": "e163fe033e9c9885a4bc83f5cfe1c0c9f017c92c517ace17bac60158fb9dd096"
+    },
+    {
+      "path": "configs/default.toml",
+      "bytes": 681,
+      "sha256": "6b6926ae80a4e58ff1eced6001d9668de9df2f6d677c1ff56e5f965f23774289"
+    },
+    {
+      "path": "outputs/correction/yolopv2-video/road_short_20261127T132753_d07f4c83/summary.json",
+      "bytes": 1641,
+      "sha256": "ca33a89722b352dc1e663535d231c5ac3386f81c75dd33c25e877c32dcf98b51"
+    },
+    {
+      "path": "outputs/correction/yolopv2/source_20261127T132655_b021cc6c/summary.json",
+      "bytes": 1382,
+      "sha256": "fc87ec42af202ac0973325a1b0acb75c430d33a4857055d8c55aa0695b472d0c"
+    },
+    {
+      "path": "project_documentation/README.md",
+      "bytes": 2424,
+      "sha256": "d0bb3e667dce815d5c7da9a10288eb8550ed344f1a403a7b9dd9a638263f8df0"
+    },
+    {
+      "path": "project_documentation/assets/architecture.png",
+      "bytes": 144402,
+      "sha256": "a3a909e6866328a713f7f2609ad126a9f1837ebade9410cc08187b788ad575b2"
+    },
+    {
+      "path": "project_documentation/assets/qualitative_comparison.png",
+      "bytes": 574278,
+      "sha256": "ce6b3d71ba426b26826971bbc0def09d425fdc33ea1d1e454bb141aef3312384"
+    },
+    {
+      "path": "project_documentation/assets/road_input.png",
+      "bytes": 194255,
+      "sha256": "54e2811e7d2e9ed9664f5dce94a229a7d38b19375b62bdbf67803036e80cf432"
+    },
+    {
+      "path": "project_documentation/assets/ufld_failure.png",
+      "bytes": 222369,
+      "sha256": "eeeae8865bab4172df3ad8eefbf2161c43f3f89502accefd01be49f282042abd"
+    },
+    {
+      "path": "project_documentation/assets/yolopv2_result.png",
+      "bytes": 224190,
+      "sha256": "19537c8ec83d7e029c018945f5ae525127fb43bc329f2d5d2cf44aaffce178a1"
+    },
+    {
+      "path": "project_documentation/markdown/01_project_overview.md",
+      "bytes": 7499,
+      "sha256": "c11987f64684bf443f7d6e9ba2d1b4968487cebff7ff01b82e2526c838ed6485"
+    },
+    {
+      "path": "project_documentation/markdown/02_technology_choices.md",
+      "bytes": 4310,
+      "sha256": "b4185aa17758acf3348aa4f5f0e15feac46d0af5d28d38098cc080ade44702b4"
+    },
+    {
+      "path": "project_documentation/markdown/03_models_and_inference.md",
+      "bytes": 4722,
+      "sha256": "169e7e500afdb45da0c97f80747cd9dde2f754563813cecde40948e216585927"
+    },
+    {
+      "path": "project_documentation/markdown/04_architecture_and_data_flow.md",
+      "bytes": 5090,
+      "sha256": "31b3308056322af5448436e642eb554e7a9612fc2491414551dd22e943d13a84"
+    },
+    {
+      "path": "project_documentation/markdown/05_improvements_and_validation.md",
+      "bytes": 8396,
+      "sha256": "6e6a5b7c53f98b7e2f868449a17d283176de99a651064a218a0fc345e8f0bc38"
+    },
+    {
+      "path": "project_documentation/markdown/06_outputs_and_usage.md",
+      "bytes": 6294,
+      "sha256": "d01aeb5716204da40725eb843cfdaf82b82049e3dd4fb54311aa7aad79745819"
+    },
+    {
+      "path": "project_documentation/pdf/00_complete_project_guide.pdf",
+      "bytes": 1247952,
+      "sha256": "a2697eb175afc3bf3d3c2f8cc67f0027055f87cc4f0feb72d6fe95a10e5aa300"
+    },
+    {
+      "path": "project_documentation/pdf/01_project_overview.pdf",
+      "bytes": 71693,
+      "sha256": "ca6053fe42e90fc5d9d71e4eb31c96b18634e7c45227b4b8a426649dcbb06163"
+    },
+    {
+      "path": "project_documentation/pdf/02_technology_choices.pdf",
+      "bytes": 69339,
+      "sha256": "5ba813a297ca641932186b9396f4bbc9e006f86ef918b81ecfabe682f727d592"
+    },
+    {
+      "path": "project_documentation/pdf/03_models_and_inference.pdf",
+      "bytes": 69042,
+      "sha256": "873d1b8e4d3cfcdcb9f320698ff5aab663985e6fc0d3be3ac57e21b93e2729ea"
+    },
+    {
+      "path": "project_documentation/pdf/04_architecture_and_data_flow.pdf",
+      "bytes": 224807,
+      "sha256": "607cb684102db9a3c49e952e14edf79b8333dddf148b36fe7dec79f5b6dc2fd7"
+    },
+    {
+      "path": "project_documentation/pdf/05_improvements_and_validation.pdf",
+      "bytes": 1054138,
+      "sha256": "0bd5e6d75ff270947ddbc745c242295127e0f601eb6d1e92ace7cfcc338d77ec"
+    },
+    {
+      "path": "project_documentation/pdf/06_outputs_and_usage.pdf",
+      "bytes": 69639,
+      "sha256": "4455a2dab3cce2d63ad1457862f23c1c34b0a4d44810486ed7b75f0059cd84df"
+    },
+    {
+      "path": "project_documentation/project_guide.md",
+      "bytes": 36418,
+      "sha256": "a96de63962ebe92dbed2ce53ee634db28059614441db1a9f767849c11e403a8c"
+    },
+    {
+      "path": "project_documentation/tools/build_pdfs.py",
+      "bytes": 25574,
+      "sha256": "0b0d084a974a35de0769686ddd10047bd05df647483415dc7b96e54e29f839d0"
+    },
+    {
+      "path": "project_documentation/tools/requirements-docs.txt",
+      "bytes": 72,
+      "sha256": "4eb645db7e0c4354ec15c9df74b95aa8c17474e57a1a982f45ba262a6230a4b0"
+    },
+    {
+      "path": "project_documentation/tools/verify_pdfs.py",
+      "bytes": 3593,
+      "sha256": "a6beb1092ca0f73a4b84a240df4e1c908bcec33b56cc1f258bb7a104a125fd36"
+    },
+    {
+      "path": "project_documentation/validation/document_manifest.json",
+      "bytes": 1959,
+      "sha256": "719808605a28fa48bc345434b4b254dcc9058ad0d798daff81fa8865ef6a909e"
+    },
+    {
+      "path": "project_documentation/validation/link_checks.json",
+      "bytes": 59,
+      "sha256": "d906eefa41bae01a1db72565c5be15a2dbf227d358f92a247de5c6c7b03135ad"
+    },
+    {
+      "path": "project_documentation/validation/pdf_checks.json",
+      "bytes": 2306,
+      "sha256": "6858b1242547983162a550db2c397a759993852e733f22253f720ad86f9c4f0b"
+    },
+    {
+      "path": "project_documentation/validation/project_snapshot.json",
+      "bytes": 1030,
+      "sha256": "5c9c7fca199168a5ca5675f3a6eaeea74092c83e4fa5a3d76d2fd725f6547ca5"
+    },
+    {
+      "path": "project_documentation/validation/source_checksums.json",
+      "bytes": 3418,
+      "sha256": "c07122c8e681acc202db1836b67d234f5a7452ae4a31a884ee271d7d418aaec0"
+    },
+    {
+      "path": "project_documentation/validation/static_checks.txt",
+      "bytes": 377,
+      "sha256": "784636e751e39ab3df4a60b4cf7f56b61f892eaf0e1ba7ac66aa341b2e075a5c"
+    },
+    {
+      "path": "project_documentation/validation/test_command.json",
+      "bytes": 406,
+      "sha256": "73800a2b92d8e503a76d1d17a82b0f031ca09cff3fb7ec9fe4f2284b32ab264c"
+    },
+    {
+      "path": "project_documentation/validation/test_results.xml",
+      "bytes": 13128,
+      "sha256": "0f1eb5e517d9eebb4c65c8922bad8b41d828611f3d1e9e036bbf77d57f6e4604"
+    },
+    {
+      "path": "project_documentation/validation/test_run.txt",
+      "bytes": 194,
+      "sha256": "997f0ce45deaca8389ec7db7800683e46f2b60f04e5c3291cbe93712188a2d07"
+    },
+    {
+      "path": "project_documentation/validation/test_summary.json",
+      "bytes": 89,
+      "sha256": "a262c1fe514ece0f0ba22aadc6f19b603e6e9f8cfa6dad9211bfb0c38e588345"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 997,
+      "sha256": "68f63265c2e5b63b4178c8008e03dfd7022b628070dd68cf6fd48f6dec3e26a2"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 1155,
+      "sha256": "d69b844abc0c4b735258fa5415efd5619495b1f9a25287cf3eea5ba1996c16e7"
+    },
+    {
+      "path": "scripts/download_weights.py",
+      "bytes": 4658,
+      "sha256": "1588fd5c9b91122bd371f5f02400b31b1e3f7a6c31d6095b6ec78c75501eb5c0"
+    },
+    {
+      "path": "src/lane_detector/__init__.py",
+      "bytes": 92,
+      "sha256": "ebd47f75304b740ff5c16bdba039a056c7d102c61d5969233b57b4b55fd2ddfd"
+    },
+    {
+      "path": "src/lane_detector/cli.py",
+      "bytes": 4170,
+      "sha256": "178d89dd2e8ae925cb0c359e46bb7e01477f71b1f5d939e65b313d14853cdb8b"
+    },
+    {
+      "path": "src/lane_detector/config.py",
+      "bytes": 3777,
+      "sha256": "1596de5c45b426ccb2eb8f4221b93e80bd8efd12aaf98ed82bf35b85c9adef76"
+    },
+    {
+      "path": "src/lane_detector/evaluation/__init__.py",
+      "bytes": 69,
+      "sha256": "fbe770ba6ca9d25b8a4e0b5be12d475ba839e4c2f64e4daa76e0a03b0a0023c8"
+    },
+    {
+      "path": "src/lane_detector/evaluation/comparison.py",
+      "bytes": 10657,
+      "sha256": "087480b52fb5a89a4cb26825feee3b0e3ec94be5b5b5c20b27a981105b6f87e1"
+    },
+    {
+      "path": "src/lane_detector/media.py",
+      "bytes": 6382,
+      "sha256": "ac6ea00e524892162a1206e0c5d3acb34ae9d65699a56f2f7d1c9cd7a5197c9e"
+    },
+    {
+      "path": "src/lane_detector/models/__init__.py",
+      "bytes": 37,
+      "sha256": "33cf3704003c2d47c49c9d65def829a3eb6083c02d6ae82d661a686de77c1d82"
+    },
+    {
+      "path": "src/lane_detector/models/detector.py",
+      "bytes": 6022,
+      "sha256": "6f30adf80e176851b697252107b4e9a96aa9fbe652401f186af598679ecd3753"
+    },
+    {
+      "path": "src/lane_detector/models/factory.py",
+      "bytes": 818,
+      "sha256": "efda9f310177639504159c85dada13ea22593e0fc10a8bfa7638a8fd159c0cde"
+    },
+    {
+      "path": "src/lane_detector/models/network.py",
+      "bytes": 2059,
+      "sha256": "5ae262279ab1e1bb1b4213ea3675802cf787f593bd0e0a8f143d18ecbbdddcff"
+    },
+    {
+      "path": "src/lane_detector/models/preprocessing.py",
+      "bytes": 2377,
+      "sha256": "a9a0920b200f02bac08428e1bf809ddbd51fe95f3c9aec7f9febcb7412fe1a38"
+    },
+    {
+      "path": "src/lane_detector/models/yolopv2.py",
+      "bytes": 7630,
+      "sha256": "6be68c571e58b78b1a97805fabe69be1cbf195040aeeadeb059a0677cb4cb3a0"
+    },
+    {
+      "path": "src/lane_detector/pipeline.py",
+      "bytes": 11882,
+      "sha256": "b5f564d32867047146c7d2283123155aa040a4da070a8027801fb9efef45e71a"
+    },
+    {
+      "path": "src/lane_detector/rendering.py",
+      "bytes": 3009,
+      "sha256": "3550fba028c0a0d89472c87a75ec400c5f415a12b42f9e9bf42db56dab780a65"
+    },
+    {
+      "path": "src/lane_detector/temporal/__init__.py",
+      "bytes": 142,
+      "sha256": "85b1b45bd87473691d463d2144e69708a562c1a5048385f5ea7bde3bc5ab521c"
+    },
+    {
+      "path": "src/lane_detector/temporal/quality.py",
+      "bytes": 2792,
+      "sha256": "3c917917a7104ad3dc0c59332c5c212156a2eda53fb8b1629924ce9574463cad"
+    },
+    {
+      "path": "src/lane_detector/temporal/reliability.py",
+      "bytes": 1173,
+      "sha256": "8faa2cdc840a3d6b64b0bbf77e8c6ddfe1d2748c8c452732c3967635e97a4e5c"
+    },
+    {
+      "path": "src/lane_detector/temporal/smoothing.py",
+      "bytes": 3867,
+      "sha256": "05eb3f276e93cd5285133caac6002c827b3a7b6902cc8635db8ccb4e42d5746f"
+    },
+    {
+      "path": "src/lane_detector/temporal/tracking.py",
+      "bytes": 10020,
+      "sha256": "6e079b2a1f57e15a81e9257892a616ae5f26db5dae7ca6368bd767f475fc6694"
+    },
+    {
+      "path": "src/lane_detector/types.py",
+      "bytes": 1980,
+      "sha256": "9cfff643852f1124e399b616fe1c25f5da5727abe17bb8a38356e1a4815e81cf"
+    },
+    {
+      "path": "tests/test_app.py",
+      "bytes": 13265,
+      "sha256": "f8c1824e35c26c0c3c7a9ca6cdd886e09f0e9106ff3a582fcdd9f60dfe8083a4"
+    },
+    {
+      "path": "tests/test_assignment.py",
+      "bytes": 1720,
+      "sha256": "7efb73b126e84270e0a358c7b61811bb93156bc5c9de1307dfa578c6aaf04d0c"
+    },
+    {
+      "path": "tests/test_model.py",
+      "bytes": 6747,
+      "sha256": "45371686338e2062e47fa52414da05b7401a8cd3b618159fa353d5f1b5205d54"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 15114,
+      "sha256": "beb47e547f077aff3644b6fd0ba29c57d6f6830ab0a0ae145c9e934c9737d6a3"
+    },
+    {
+      "path": "tests/test_quality.py",
+      "bytes": 3574,
+      "sha256": "693ff660e596d13f21223c28846439617d84f4e952029eab00471fee710e6b92"
+    },
+    {
+      "path": "tests/test_temporal.py",
+      "bytes": 6418,
+      "sha256": "f003b622cbe6c7237265348f54795fdea9510169073dadd49b8e35ad39a68c1f"
+    },
+    {
+      "path": "tests/test_yolopv2.py",
+      "bytes": 5399,
+      "sha256": "5b3764a26b2ad7d50ef217aa89e5275ff7b53782fe711e646cbf9700e6f84a7b"
+    },
+    {
+      "path": "weights/culane_res18.pth",
+      "bytes": 825264756,
+      "sha256": "956616371ee758551c455d28c1c8a9732b39d7fbd85bc70b9869424a5121f967"
+    },
+    {
+      "path": "weights/culane_res18.sha256",
+      "bytes": 84,
+      "sha256": "4c5ed7baa890edc0c4df5d5bd86e3f85e0e3297d45475ea4c43480484b320f1d"
+    },
+    {
+      "path": "weights/yolopv2.pt",
+      "bytes": 156380200,
+      "sha256": "f2a8c8374203ae3e67ff9c184e931f763957de92a993b23269e4e721627f1f8c"
+    },
+    {
+      "path": "weights/yolopv2.sha256",
+      "bytes": 78,
+      "sha256": "d0d1cbf38c508a26a120b04a99a4544d6dc78d81b2e76bfa64b7df2a5c64b25f"
+    }
+  ]
+}
