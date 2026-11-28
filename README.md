@@ -181,3 +181,18 @@ The [documentation folder](project_documentation/README.md) contains six topic g
 Markdown and PDF, an architecture diagram, qualitative examples, and validation evidence.
 Start with the [complete PDF handbook](project_documentation/pdf/00_complete_project_guide.pdf)
 or its [editable Markdown version](project_documentation/project_guide.md).
+## Final Results
+
+The lane detection pipeline was tested on a real road image using the YOLOPv2 detector with fixed smoothing on CPU.
+
+| Metric | Result |
+|---|---|
+| Observed lane instances | 4 |
+| Estimated lane instances | 0 |
+| Rejected predictions | 0 |
+| Processing time | 3.37 s |
+| Lane reliability scores | 0.66 to 0.86 |
+
+The detector found all visible lane markings in a single pass without any rejected predictions. Reliability scores are heuristic, not probabilities of correctness.
+
+**Full results:** [View result images and videos](https://drive.google.com/file/d/1aqYtvSdJXEUszrMzl2GyYZyixLLwAqpc/view?usp=drivesdk)
